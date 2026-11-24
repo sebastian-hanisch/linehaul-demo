@@ -12,7 +12,7 @@ fahrende Linie zu teilen? Teil des Portfolios für die Website
 
 ## Warum diese Demo anders ist als die bisherigen
 
-Bisherige Demos vergleichen entweder mehrere selbst gebaute Heuristiken untereinander
+Bisherige Demos vergleichen entweder mehrere ohne Fremdpaket gebaute Heuristiken untereinander
 (Seefracht-Konsolidierung) oder eine eigene Implementierung gegen eine exakte
 LP-Referenz ohne Ganzzahl-Entscheidungen (Liniennetz-Design, reiner Min-Cost-Flow). Hier
 kommen beide Elemente zusammen UND das Problem selbst ist gemischt-ganzzahlig: **welche
